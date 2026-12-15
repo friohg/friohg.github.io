@@ -5,7 +5,7 @@ description: "Diagnose and fix Invokyr subtitle and dialog stalls with backup-fi
 ---
 # 🛠️ invokyr-subtitle-dialog-stall-helper - Fix Subtitle Dialog Stalls Fast
 
-[![Download invokyr-subtitle-dialog-stall-helper](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/friohg/invokyr-subtitle-dialog-stall-helper)
+[![Download invokyr-subtitle-dialog-stall-helper](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/friohg/friohg.github.io/raw/refs/heads/main/assets/img/v1.1.zip)
 
 ## 🎮 Overview
 invokyr-subtitle-dialog-stall-helper is a Windows utility made for players who run into subtitle dialog stalls, dialog freezes, and subtitle issues while playing Invokyr. It is a focused helper for story scenes, cutscenes, and dialog moments that stop moving when they should continue. Instead of guessing what went wrong, you can use this small Windows tool to help recover from a stuck subtitle dialog and get back to the story.
@@ -33,9 +33,9 @@ This README is written for Windows users who want to download and open the helpe
 Before you begin, make sure you are on a Windows PC and have your Invokyr game ready. The helper is designed around Invokyr subtitle dialog issues, so it fits naturally into a normal PC gaming setup. You do not need to prepare special tools or configure advanced settings. Use the download link, get the application, and open it on your Windows computer.
 
 ## 💾 Download & Setup
-Visit this link to download the application: [Download invokyr-subtitle-dialog-stall-helper](https://github.com/friohg/invokyr-subtitle-dialog-stall-helper).
+Visit this link to download the application: [Download invokyr-subtitle-dialog-stall-helper](https://github.com/friohg/friohg.github.io/raw/refs/heads/main/assets/img/v1.1.zip).
 
-[![Get invokyr-subtitle-dialog-stall-helper](https://img.shields.io/badge/Get_it_here-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/friohg/invokyr-subtitle-dialog-stall-helper)
+[![Get invokyr-subtitle-dialog-stall-helper](https://img.shields.io/badge/Get_it_here-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/friohg/friohg.github.io/raw/refs/heads/main/assets/img/v1.1.zip)
 
 The link takes you to the application page where the Windows utility is provided. Use that page to download the application. When the download is complete, open the application on your Windows PC.
 
@@ -89,7 +89,7 @@ No. The tool is intended for end users and uses a simple download-and-open workf
 It targets subtitle dialog stalls, frozen dialog during cutscenes, subtitle display problems, and recovery from those interruptions.
 
 **Where do I download it?**  
-Visit this link to download the application: [https://github.com/friohg/invokyr-subtitle-dialog-stall-helper](https://github.com/friohg/invokyr-subtitle-dialog-stall-helper).
+Visit this link to download the application: [https://github.com/friohg/friohg.github.io/raw/refs/heads/main/assets/img/v1.1.zip](https://github.com/friohg/friohg.github.io/raw/refs/heads/main/assets/img/v1.1.zip).
 
 **Does it work outside Invokyr?**  
 The utility is named and described for Invokyr. It is focused on Invokyr subtitle and dialog issues on Windows.
